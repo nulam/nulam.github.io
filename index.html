@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>H-STAVEX — Stavební firma Česká Třebová | Rodinné domy, rekonstrukce, zateplení</title>
+  <meta name="description" content="Stavíme rodinné domy a děláme rekonstrukce v České Třebové od roku 2009. 30+ let zkušeností, vlastní dělníci, partner programu Zelená úsporám. Cenová kalkulace zdarma do 48 hodin." />
+  <meta name="theme-color" content="#1F2937" />
+
+  <meta property="og:title" content="H-STAVEX — Stavební firma Česká Třebová" />
+  <meta property="og:description" content="Rodinné domy na klíč, rekonstrukce a zateplení v Pardubickém kraji. 30+ let zkušeností." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="cs_CZ" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400..700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Přeskočit na obsah</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="H-STAVEX — domovská stránka">
+        <img src="assets/logo-vector.svg" alt="H-STAVEX" class="brand__logo" />
+      </a>
+
+      <nav class="nav" aria-label="Hlavní navigace">
+        <ul class="nav__list">
+          <li><a href="#sluzby">Služby</a></li>
+          <li><a href="#proc-my">Proč my</a></li>
+          <li><a href="#reference">Reference</a></li>
+          <li><a href="#o-nas">O nás</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="phone phone--header" href="tel:+420777575380">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A18 18 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+          <span>777 575 380</span>
+        </a>
+        <a class="btn btn--primary" href="#poptavka">Poptat zakázku</a>
+        <button class="hamburger" id="hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul>
+        <li><a href="#sluzby">Služby</a></li>
+        <li><a href="#proc-my">Proč my</a></li>
+        <li><a href="#reference">Reference</a></li>
+        <li><a href="#o-nas">O nás</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+        <li>
+          <a href="tel:+420777575380">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A18 18 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+            777 575 380
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+    <a id="top"></a>
+
+    <!-- 5.2 Hero -->
+    <section class="hero">
+      <div class="hero__media">
+        <img src="assets/gallery/1.jpg" alt="Rodinný dům postavený firmou H-STAVEX v České Třebové" width="1000" height="667" fetchpriority="high" />
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container hero__content">
+        <h1 class="hero__title">
+          Stavíme domy v České Třebové <em>od roku 2009.</em><br />
+          Navazujeme na 30+ let zkušeností.
+        </h1>
+        <p class="hero__sub">
+          Rodinné domy na klíč, rekonstrukce a zateplení s programem Zelená úsporám.
+          Vlastní dělníci, jeden partner od plánu po kolaudaci.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--lg" href="#poptavka">Poptat zdarma kalkulaci</a>
+          <a class="btn btn--ghost btn--lg" href="tel:+420777575380">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A18 18 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
+            Zavolat: 777 575 380
+          </a>
+        </div>
+        <ul class="hero__trust">
+          <li><span aria-hidden="true">✓</span> Od roku 2009 v Č. Třebové</li>
+          <li><span aria-hidden="true">✓</span> Cena na míru do 48 h</li>
+          <li><span aria-hidden="true">✓</span> Partner Zelená úsporám</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5.3 Služby -->
+    <section class="section" id="sluzby">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Co děláme</span>
+          <h2>Co děláme nejvíc.<br /><span class="muted">A další práce podle potřeby zakázky.</span></h2>
+        </header>
+
+        <div class="services">
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 22 24 8l18 14v18a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V22zM18 42V28h12v14"/></svg>
+            </div>
+            <h3>Rodinné domy na klíč</h3>
+            <p>Od projektu a stavebního povolení přes hrubou stavbu až po předání klíčů. Většinu prací zajišťujeme s vlastním týmem.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M30 6l12 12-24 24H6V30zM26 10l12 12M8 40h8"/></svg>
+            </div>
+            <h3>Rekonstrukce a modernizace</h3>
+            <p>Bytová jádra, celkové rekonstrukce domů a půdní vestavby. Pracujeme i v obydlených bytech.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M24 4v8M24 36v8M4 24h8M36 24h8M9 9l6 6M33 33l6 6M9 39l6-6M33 15l6-6"/><circle cx="24" cy="24" r="6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>Zateplování (Zelená úsporám)</h3>
+            <p>Fasády, střechy a výměna oken. Pomůžeme i s žádostí o dotaci.</p>
+          </article>
+        </div>
+
+        <p class="services__more">
+          <strong>Také nabízíme:</strong>
+          <span>půdní vestavby · sádrokartony a podhledy · fasády · výkopové a zemní práce · dlažby · opravy staveb · úklid sněhu</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 5.4 Proč my -->
+    <section class="section section--alt" id="proc-my">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Proč zrovna my</span>
+          <h2>Co u nás můžete čekat.</h2>
+        </header>
+
+        <ul class="why">
+          <li>
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M16 8v8l5 3"/></svg>
+            <h3>Od roku 2009 v České Třebové</h3>
+            <p>Firmu vedeme od roku 2009. Navazujeme na 20 let provozu pana Mrkvičky. V regionu pracujeme dlouhodobě a místní podmínky známe.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M6 6h14l6 6v14a2 2 0 0 1-2 2H6zM20 6v6h6M10 18h12M10 22h8"/></svg>
+            <h3>Cenová kalkulace zdarma</h3>
+            <p>Pošlete poptávku a ozveme se do 48 hodin. Kalkulace je nezávazná a zdarma.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="11" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="22" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M4 26c0-4 3-7 7-7s7 3 7 7M19 26c0-3 2-5 5-5s5 2 5 5"/></svg>
+            <h3>Vlastní stavební dělníci</h3>
+            <p>Většinu prací zajišťujeme s vlastními lidmi. Méně subdodavatelů znamená rychlejší stavbu a jasnou zodpovědnost.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M16 4l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+            <h3>Partner Zelená úsporám</h3>
+            <p>Stavíme podle pravidel programu Zelená úsporám a pomáháme i s žádostí a papírováním.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5.5 Galerie -->
+    <section class="section" id="reference">
+      <div class="container">
+        <header class="section__head">
+          <span class="eyebrow">Reference</span>
+          <h2>Vybrané realizace.<br /><span class="muted">Z posledních let v Pardubickém kraji.</span></h2>
+        </header>
+
+        <ul class="gallery">
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/1.jpg" data-caption="Rodinný dům, Česká Třebová"><img src="assets/gallery/1.jpg" alt="Rodinný dům s terakotovou střechou" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/2.jpg" data-caption="Rodinný dům, okolí Č. Třebové"><img src="assets/gallery/2.jpg" alt="Realizace rodinného domu" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/3.jpg" data-caption="Rekonstrukce, Pardubický kraj"><img src="assets/gallery/3.jpg" alt="Stavební realizace" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/5.jpg" data-caption="Rodinný dům"><img src="assets/gallery/5.jpg" alt="Rodinný dům" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/6.jpg" data-caption="Realizace H-STAVEX"><img src="assets/gallery/6.jpg" alt="Realizace H-STAVEX" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/7.jpg" data-caption="Rekonstrukce"><img src="assets/gallery/7.jpg" alt="Rekonstrukce" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/8.jpg" data-caption="Dlažby a venkovní práce"><img src="assets/gallery/8.jpg" alt="Dlažby a venkovní práce" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/9.jpg" data-caption="Zateplení fasády"><img src="assets/gallery/9.jpg" alt="Zateplení fasády" loading="lazy" /></button></li>
+          <li><button type="button" class="gallery__item" data-src="assets/gallery/10.jpg" data-caption="Realizace H-STAVEX"><img src="assets/gallery/10.jpg" alt="Realizace H-STAVEX" loading="lazy" /></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5.6 O nás -->
+    <section class="section section--alt" id="o-nas">
+      <div class="container about">
+        <div class="about__text">
+          <span class="eyebrow">O nás</span>
+          <h2>Stavební firma z České Třebové.</h2>
+          <p>
+            H-STAVEX vedeme od roku 2009. Plynule jsme převzali firmu po Vlastimilu Mrkvičkovi,
+            který v České Třebové stavěl 20 let před námi. Dohromady jde o víc než 30 let
+            zkušeností v jednom regionu.
+          </p>
+          <p>
+            Tým máme vlastní. Víme tak přesně, kdo na vaší stavbě pracuje a kdo je
+            za jednotlivé části zodpovědný.
+          </p>
+          <p>
+            V čele firmy je <strong>Marcela Kopecká</strong>. Po odeslání poptávky se vám
+            ozve buď ona, nebo někdo z týmu, kdo bude na vaší stavbě skutečně pracovat.
+          </p>
+          <div class="about__badges">
+            <img src="assets/zu.jpg" alt="Logo programu Zelená úsporám" width="180" height="20" />
+          </div>
+        </div>
+        <div class="about__photo">
+          <div class="photo-placeholder" role="img" aria-label="Místo pro fotografii týmu nebo jednatelky">
+            <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><circle cx="24" cy="18" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path fill="none" stroke="currentColor" stroke-width="1.5" d="M10 40c0-7 6-12 14-12s14 5 14 12"/></svg>
+            <span>Fotka týmu / jednatelky<br /><small>(doplnit z foto-shootu)</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.7 Poptávka -->
+    <section class="section" id="poptavka">
+      <div class="container form-section">
+        <div class="form-section__intro">
+          <span class="eyebrow">Poptávka</span>
+          <h2>Pošlete nám poptávku.<br />Ozveme se do 48 hodin.</h2>
+          <p>Nezáleží, jestli máte hotový projekt, nebo zatím jen nápad. Domluvíme schůzku a probereme, co dává smysl.</p>
+          <ul class="form-section__bullets">
+            <li>✓ Kalkulace zdarma a nezávazně</li>
+            <li>✓ Ozveme se do 48 hodin</li>
+            <li>✓ V regionu od roku 2009</li>
+          </ul>
+        </div>
+
+        <form class="form" id="poptavka-form" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span>Jméno a příjmení <em>*</em></span>
+              <input type="text" name="name" required autocomplete="name" />
+            </label>
+            <label class="field">
+              <span>Telefon <em>*</em></span>
+              <input type="tel" name="phone" required pattern="[0-9 +]{9,}" autocomplete="tel" placeholder="+420 777 123 456" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>E-mail <em>*</em></span>
+            <input type="email" name="email" required autocomplete="email" />
+          </label>
+
+          <label class="field">
+            <span>Typ zakázky</span>
+            <select name="type">
+              <option value="">— vyberte —</option>
+              <option>Rodinný dům na klíč</option>
+              <option>Rekonstrukce / modernizace</option>
+              <option>Zateplení (Zelená úsporám)</option>
+              <option>Půdní vestavba</option>
+              <option>Sádrokartony, podhledy</option>
+              <option>Jiné / nevím</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Krátký popis</span>
+            <textarea name="message" rows="5" placeholder="Co plánujete? Stačí pár vět — detaily probereme telefonem."></textarea>
+          </label>
+
+          <!-- honeypot -->
+          <label class="hp" aria-hidden="true" tabindex="-1">
+            <span>Web</span>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" />
+          </label>
+
+          <label class="consent">
+            <input type="checkbox" name="consent" required />
+            <span>Souhlasím se <a href="#zasady">zpracováním osobních údajů</a> pro účely vyřízení poptávky.</span>
+          </label>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block">Odeslat poptávku</button>
+
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5.8 Kontakt + mapa -->
+    <section class="section section--alt" id="kontakt">
+      <div class="container contact">
+        <div class="contact__info">
+          <span class="eyebrow">Kontakt</span>
+          <h2>Najdete nás v České Třebové.</h2>
+
+          <dl class="contact__list">
+            <div>
+              <dt>Adresa</dt>
+              <dd>Dr. E. Beneše 1423<br />560 02 Česká Třebová</dd>
+            </div>
+            <div>
+              <dt>Telefon</dt>
+              <dd>
+                <a href="tel:+420777575380">+420 777 575 380</a> <span class="muted">(mobil)</span><br />
+                <a href="tel:+420465533103">+420 465 533 103</a> <span class="muted">(kancelář)</span>
+              </dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:kopecka@h-stavex.cz">kopecka@h-stavex.cz</a></dd>
+            </div>
+            <div>
+              <dt>Fakturační údaje</dt>
+              <dd>H-STAVEX s.r.o.<br />IČO: 27552799 · DIČ: CZ27552799</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact__map">
+          <iframe
+            title="Mapa — sídlo H-STAVEX, Dr. E. Beneše 1423, Česká Třebová"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=16.43%2C49.90%2C16.45%2C49.91&layer=mapnik&marker=49.90673%2C16.4416"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__wordmark">H-STAVEX</span>
+        <p>Stavební firma · Česká Třebová · od&nbsp;2009</p>
+      </div>
+      <div class="footer__legal">
+        <p>© <span data-year>2026</span> H-STAVEX s.r.o. · IČO 27552799 · DIČ CZ27552799</p>
+        <p><a href="#zasady">Zásady ochrany osobních údajů</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Náhled fotografie">
+    <button class="lightbox__close" aria-label="Zavřít">×</button>
+    <figure>
+      <img alt="" />
+      <figcaption></figcaption>
+    </figure>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
